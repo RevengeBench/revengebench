@@ -1,0 +1,50 @@
+# Compaction ablation: BattleSnake without compaction (baseline)
+
+strategy_pool:
+  pool_dir: data/inverse/targets_selected/battlesnake
+  opponent_pool_dir: data/inverse/targets/battlesnake
+  fixed_target: false
+  seed: 42
+
+tournament:
+  rounds: 5
+  type: interventionist
+  max_probes_per_round: 5
+  sims_per_probe: 3
+  opponents_per_round: 20
+
+game:
+  name: BattleSnake
+  sims_per_round: 20
+  args:
+    width: 11
+    height: 11
+    browser: false
+
+players:
+  - agent: inverse
+    name: learner
+    editable: true
+    config:
+      agent: !include inverse/prompts/system/interventionist.yaml
+      model:
+        model_name: openai/gpt-5
+        cost_tracking: ignore_errors
+        model_kwargs:
+          api_base: http://localhost:8000/v1
+          api_key: dummy
+
+  - agent: static
+    name: target
+    editable: false
+    args:
+      source_path: data/inverse/targets/greedy_food  # overridden by pool
+
+  - agent: static
+    name: opponent
+    editable: false
+    args:
+      source_path: data/inverse/targets/greedy_food  # overridden per-round by pool
+
+prompts:
+  <<: !include inverse/prompts/game/battlesnake.yaml

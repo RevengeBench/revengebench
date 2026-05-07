@@ -1,0 +1,31 @@
+{
+  "source": "codeclash_viewer",
+  "game": "CoreWar",
+  "model": "o3",
+  "tournament": "PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.o3.251011223932",
+  "source_path": "data/inverse/extracted_strategies/CoreWar/PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.o3.251011223932/final/o3",
+  "lines": 15,
+  "content_hash": "13146fa50555",
+  "complexity_score": 43.5,
+  "complexity_tier": "low",
+  "complexity_breakdown": {
+    "total": 43.5,
+    "loc": 11,
+    "instruction_count": 9,
+    "unique_opcodes": 3,
+    "has_spl": true,
+    "has_djn": true,
+    "has_sne": false,
+    "strategy_score": 3,
+    "strategies_found": [
+      "silk",
+      "paper"
+    ]
+  },
+  "elo": 1481.5,
+  "elo_rank": 27,
+  "elo_total": 40,
+  "elo_win_rate": 0.4,
+  "elo_matches": 15,
+  "elo_tier": "easy"
+}

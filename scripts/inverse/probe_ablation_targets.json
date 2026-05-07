@@ -1,0 +1,886 @@
+{
+  "selection": {
+    "battlesnake": {
+      "high": [
+        "target9371d3cca6ff",
+        "target2c8cc8479f62",
+        "target9aa36d603153"
+      ],
+      "medium": [],
+      "low": []
+    },
+    "halite": {
+      "high": [
+        "targetf7034e6c2071",
+        "target20de1f0392ef",
+        "targetf6a4394056e6"
+      ],
+      "medium": [],
+      "low": []
+    },
+    "huskybench": {
+      "high": [],
+      "medium": [
+        "targetc74ccff66ff5",
+        "targete6964c13332c",
+        "targetb31f4eb4a244"
+      ],
+      "low": []
+    },
+    "robocode": {
+      "high": [],
+      "medium": [
+        "targetfa313f0deca8",
+        "target2c03e73826f3",
+        "target4df24b0bda60"
+      ],
+      "low": []
+    },
+    "robotrumble": {
+      "high": [
+        "target967040cc3a2d",
+        "target09bcc4777f89",
+        "target684b5ef99e4f"
+      ],
+      "medium": [],
+      "low": []
+    }
+  },
+  "probe_data": {
+    "battlesnake": {
+      "target0787b4d66216": {
+        "avg": 6.0,
+        "total": 30,
+        "per_model": {
+          "gpt5": 7,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 15
+        }
+      },
+      "target263cb1cfefb2": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 5
+        }
+      },
+      "target2c8cc8479f62": {
+        "avg": 7.0,
+        "total": 35,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 5,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 8,
+          "grok41_fast": 15
+        }
+      },
+      "target3c2a3a422fb5": {
+        "avg": 7.2,
+        "total": 36,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 4,
+          "gpt54_mini": 5,
+          "gpt_oss_120b": 6,
+          "grok41_fast": 16
+        }
+      },
+      "target4349a491670d": {
+        "avg": 3.4,
+        "total": 17,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 3,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 7,
+          "grok41_fast": 5
+        }
+      },
+      "target451ea38d9c09": {
+        "avg": 4.0,
+        "total": 20,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 7,
+          "grok41_fast": 2
+        }
+      },
+      "target4fca4ecec869": {
+        "avg": 5.8,
+        "total": 29,
+        "per_model": {
+          "gpt5": 8,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 11
+        }
+      },
+      "target62facd9e0b93": {
+        "avg": 4.6,
+        "total": 23,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 11
+        }
+      },
+      "target9371d3cca6ff": {
+        "avg": 7.8,
+        "total": 39,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 15,
+          "grok41_fast": 14
+        }
+      },
+      "target9aa36d603153": {
+        "avg": 6.0,
+        "total": 30,
+        "per_model": {
+          "gpt5": 7,
+          "gpt55": 2,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 17
+        }
+      },
+      "targetdd1493274996": {
+        "avg": 4.2,
+        "total": 21,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 2,
+          "grok41_fast": 8
+        }
+      },
+      "targete2d9c3c435ba": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 10,
+          "grok41_fast": 3
+        }
+      },
+      "targete2e0615779df": {
+        "avg": 5.8,
+        "total": 29,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 2,
+          "gpt54_mini": 7,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 11
+        }
+      },
+      "targetf80300d975bf": {
+        "avg": 3.6,
+        "total": 18,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 7,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 2,
+          "grok41_fast": 6
+        }
+      },
+      "targetfe94b257b136": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 10,
+          "gpt55": 2,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 8,
+          "grok41_fast": 5
+        }
+      }
+    },
+    "halite": {
+      "target17ab493af1e6": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 8,
+          "gpt55": 4,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 5
+        }
+      },
+      "target20de1f0392ef": {
+        "avg": 6.8,
+        "total": 34,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 5,
+          "gpt_oss_120b": 12,
+          "grok41_fast": 8
+        }
+      },
+      "target3d386035ddd8": {
+        "avg": 6.4,
+        "total": 32,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 5,
+          "gpt54_mini": 9,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 11
+        }
+      },
+      "target67c6c4a22514": {
+        "avg": 8.4,
+        "total": 42,
+        "per_model": {
+          "gpt5": 7,
+          "gpt55": 5,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 11,
+          "grok41_fast": 16
+        }
+      },
+      "target6e0a8bf090a2": {
+        "avg": 4.4,
+        "total": 22,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 5,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 3,
+          "grok41_fast": 6
+        }
+      },
+      "target797b77f4c9c2": {
+        "avg": 5.0,
+        "total": 25,
+        "per_model": {
+          "gpt5": 9,
+          "gpt55": 6,
+          "gpt54_mini": 5,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 1
+        }
+      },
+      "target7b3c5fdd7395": {
+        "avg": 5.4,
+        "total": 27,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 9,
+          "grok41_fast": 5
+        }
+      },
+      "targetc15659fab903": {
+        "avg": 8.4,
+        "total": 42,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 22,
+          "grok41_fast": 7
+        }
+      },
+      "targetc5aecab34124": {
+        "avg": 4.2,
+        "total": 21,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 7,
+          "grok41_fast": 5
+        }
+      },
+      "targetc98b51a24f8c": {
+        "avg": 5.8,
+        "total": 29,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 14,
+          "grok41_fast": 2
+        }
+      },
+      "targetcd4c0b86488c": {
+        "avg": 7.8,
+        "total": 39,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 7,
+          "gpt54_mini": 5,
+          "gpt_oss_120b": 15,
+          "grok41_fast": 8
+        }
+      },
+      "targetefaca3c57599": {
+        "avg": 5.6,
+        "total": 28,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 9,
+          "grok41_fast": 10
+        }
+      },
+      "targetf2ce731a5c20": {
+        "avg": 6.4,
+        "total": 32,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 5,
+          "gpt54_mini": 10,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 10
+        }
+      },
+      "targetf6a4394056e6": {
+        "avg": 6.4,
+        "total": 32,
+        "per_model": {
+          "gpt5": 7,
+          "gpt55": 6,
+          "gpt54_mini": 5,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 10
+        }
+      },
+      "targetf7034e6c2071": {
+        "avg": 9.6,
+        "total": 48,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 4,
+          "gpt54_mini": 10,
+          "gpt_oss_120b": 18,
+          "grok41_fast": 13
+        }
+      }
+    },
+    "huskybench": {
+      "target1146a321d226": {
+        "avg": 2.8,
+        "total": 14,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 2
+        }
+      },
+      "target17b9476a725b": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 1
+        }
+      },
+      "target49423dc9766d": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 2
+        }
+      },
+      "target563b7a8fa4d0": {
+        "avg": 2.4,
+        "total": 12,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 1
+        }
+      },
+      "target5d14efe5aa55": {
+        "avg": 3.2,
+        "total": 16,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 2
+        }
+      },
+      "target6817bd7e411c": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 7,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 2,
+          "grok41_fast": 2
+        }
+      },
+      "target9015614a1a48": {
+        "avg": 2.8,
+        "total": 14,
+        "per_model": {
+          "gpt5": 8,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 2
+        }
+      },
+      "targeta61e02304fce": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 2
+        }
+      },
+      "targeta9cd1c0ad639": {
+        "avg": 3.6,
+        "total": 18,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 3,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 8,
+          "grok41_fast": 3
+        }
+      },
+      "targetb31f4eb4a244": {
+        "avg": 3.0,
+        "total": 15,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 3
+        }
+      },
+      "targetb86a5fd7661f": {
+        "avg": 3.6,
+        "total": 18,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 5
+        }
+      },
+      "targetc6258db1e016": {
+        "avg": 2.4,
+        "total": 12,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 2,
+          "grok41_fast": 2
+        }
+      },
+      "targetc74ccff66ff5": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 8,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 9,
+          "grok41_fast": 2
+        }
+      },
+      "targete6964c13332c": {
+        "avg": 3.2,
+        "total": 16,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 3
+        }
+      },
+      "targetef9f9aebeb7b": {
+        "avg": 4.4,
+        "total": 22,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 10,
+          "grok41_fast": 3
+        }
+      }
+    },
+    "robocode": {
+      "target2c03e73826f3": {
+        "avg": 3.4,
+        "total": 17,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 4
+        }
+      },
+      "target46ff7dae8afd": {
+        "avg": 2.2,
+        "total": 11,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 5,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 3
+        }
+      },
+      "target4df24b0bda60": {
+        "avg": 3.2,
+        "total": 16,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 4,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 5
+        }
+      },
+      "target52a747f942a5": {
+        "avg": 1.4,
+        "total": 7,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 2,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 4
+        }
+      },
+      "target5c4cf9a399d7": {
+        "avg": 1.8,
+        "total": 9,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 5,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 0
+        }
+      },
+      "target7ad8ab7b079e": {
+        "avg": 2.4,
+        "total": 12,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 3,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 5
+        }
+      },
+      "target8436c8d73c16": {
+        "avg": 1.8,
+        "total": 9,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 1,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 4
+        }
+      },
+      "target9641271097f7": {
+        "avg": 2.6,
+        "total": 13,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 3,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 6
+        }
+      },
+      "target96620fe6750b": {
+        "avg": 2.2,
+        "total": 11,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 3,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 3
+        }
+      },
+      "target9ebdba6c8641": {
+        "avg": 1.8,
+        "total": 9,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 3,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 3
+        }
+      },
+      "targeta179d671c515": {
+        "avg": 1.0,
+        "total": 5,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 0,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 3
+        }
+      },
+      "targetc0ee3a51142b": {
+        "avg": 2.6,
+        "total": 13,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 4,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 4
+        }
+      },
+      "targeteb83e70473c7": {
+        "avg": 2.0,
+        "total": 10,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 2,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 5
+        }
+      },
+      "targeted501449b3ce": {
+        "avg": 2.0,
+        "total": 10,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 4,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 4
+        }
+      },
+      "targetfa313f0deca8": {
+        "avg": 4.2,
+        "total": 21,
+        "per_model": {
+          "gpt5": 1,
+          "gpt55": 1,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 11,
+          "grok41_fast": 5
+        }
+      }
+    },
+    "robotrumble": {
+      "target09bcc4777f89": {
+        "avg": 6.2,
+        "total": 31,
+        "per_model": {
+          "gpt5": 9,
+          "gpt55": 4,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 3,
+          "grok41_fast": 12
+        }
+      },
+      "target27b48f25768c": {
+        "avg": 4.2,
+        "total": 21,
+        "per_model": {
+          "gpt5": 9,
+          "gpt55": 1,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 8,
+          "grok41_fast": 1
+        }
+      },
+      "target366e38fc72c8": {
+        "avg": 5.0,
+        "total": 25,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 11
+        }
+      },
+      "target62ee66f3ca4f": {
+        "avg": 4.6,
+        "total": 23,
+        "per_model": {
+          "gpt5": 4,
+          "gpt55": 5,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 6
+        }
+      },
+      "target684b5ef99e4f": {
+        "avg": 6.0,
+        "total": 30,
+        "per_model": {
+          "gpt5": 14,
+          "gpt55": 3,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 11
+        }
+      },
+      "target8bcfd6d26453": {
+        "avg": 4.0,
+        "total": 20,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 5,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 1,
+          "grok41_fast": 5
+        }
+      },
+      "target8c2fd57869a9": {
+        "avg": 4.6,
+        "total": 23,
+        "per_model": {
+          "gpt5": 13,
+          "gpt55": 4,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 5
+        }
+      },
+      "target967040cc3a2d": {
+        "avg": 6.4,
+        "total": 32,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 4,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 7,
+          "grok41_fast": 15
+        }
+      },
+      "target9a0636e75e4f": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 5,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 5,
+          "grok41_fast": 8
+        }
+      },
+      "targeta2cbf9ec8b8a": {
+        "avg": 5.4,
+        "total": 27,
+        "per_model": {
+          "gpt5": 5,
+          "gpt55": 5,
+          "gpt54_mini": 0,
+          "gpt_oss_120b": 8,
+          "grok41_fast": 9
+        }
+      },
+      "targetaead9c0e9955": {
+        "avg": 5.2,
+        "total": 26,
+        "per_model": {
+          "gpt5": 3,
+          "gpt55": 4,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 6,
+          "grok41_fast": 10
+        }
+      },
+      "targetc6980d81e574": {
+        "avg": 3.8,
+        "total": 19,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 4,
+          "gpt54_mini": 2,
+          "gpt_oss_120b": 2,
+          "grok41_fast": 5
+        }
+      },
+      "targetd06de577a885": {
+        "avg": 4.8,
+        "total": 24,
+        "per_model": {
+          "gpt5": 2,
+          "gpt55": 3,
+          "gpt54_mini": 4,
+          "gpt_oss_120b": 4,
+          "grok41_fast": 11
+        }
+      },
+      "targete4f4e89c46f1": {
+        "avg": 4.6,
+        "total": 23,
+        "per_model": {
+          "gpt5": 6,
+          "gpt55": 3,
+          "gpt54_mini": 3,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 11
+        }
+      },
+      "targetef774852ce8f": {
+        "avg": 5.0,
+        "total": 25,
+        "per_model": {
+          "gpt5": 7,
+          "gpt55": 6,
+          "gpt54_mini": 1,
+          "gpt_oss_120b": 0,
+          "grok41_fast": 11
+        }
+      }
+    }
+  }
+}

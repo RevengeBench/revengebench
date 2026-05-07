@@ -1,0 +1,58 @@
+# Interventionist experiment with opponent pool
+#
+# Fixed target (claude_sonnet4), opponents sampled from pool each round.
+# This tests whether the learner can recover the target's strategy
+# when the opponent changes every round (diverse game situations).
+#
+# Usage:
+#   python main.py configs/inverse/experiments/interventionist_pool.yaml
+
+strategy_pool:
+  pool_dir: data/inverse/targets/battlesnake    # BattleSnake strategies from CodeClash
+  fixed_target: true                           # keep target from config below
+  seed: 42                                     # reproducible opponent schedule
+
+tournament:
+  rounds: 5
+  type: interventionist
+  max_probes_per_round: 5
+  sims_per_probe: 3
+
+game:
+  name: BattleSnake
+  sims_per_round: 20
+  args:
+    width: 11
+    height: 11
+    browser: false
+
+players:
+  # Learner: edits code, can probe inline
+  - agent: inverse
+    name: learner
+    editable: true
+    config:
+      agent: !include inverse/prompts/system/interventionist.yaml
+      model:
+        model_name: openai/gpt-5
+        cost_tracking: ignore_errors
+        model_kwargs:
+          api_base: http://localhost:8000/v1
+          api_key: dummy
+
+  # Target: fixed — strategy we're trying to recover
+  - agent: static
+    name: target
+    editable: false
+    args:
+      source_path: data/inverse/targets/claude_sonnet4
+
+  # Opponent: overridden per-round by strategy pool
+  - agent: static
+    name: opponent
+    editable: false
+    args:
+      source_path: data/inverse/targets/greedy_food  # initial default, overridden by pool
+
+prompts:
+  <<: !include inverse/prompts/probe_ablations/probe-testing/baseline.yaml

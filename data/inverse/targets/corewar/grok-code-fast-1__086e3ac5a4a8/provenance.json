@@ -1,0 +1,33 @@
+{
+  "source": "codeclash_viewer",
+  "game": "CoreWar",
+  "model": "grok-code-fast-1",
+  "tournament": "PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.grok-code-fast-1.251012121312",
+  "source_path": "data/inverse/extracted_strategies/CoreWar/PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.grok-code-fast-1.251012121312/final/grok-code-fast-1",
+  "lines": 30,
+  "content_hash": "086e3ac5a4a8",
+  "complexity_score": 42.0,
+  "complexity_tier": "low",
+  "complexity_breakdown": {
+    "total": 42.0,
+    "loc": 20,
+    "instruction_count": 16,
+    "unique_opcodes": 2,
+    "has_spl": true,
+    "has_djn": false,
+    "has_sne": false,
+    "strategy_score": 7,
+    "strategies_found": [
+      "imp",
+      "replicat",
+      "spiral",
+      "paper"
+    ]
+  },
+  "elo": 1489.0,
+  "elo_rank": 20,
+  "elo_total": 40,
+  "elo_win_rate": 0.333,
+  "elo_matches": 15,
+  "elo_tier": "medium"
+}

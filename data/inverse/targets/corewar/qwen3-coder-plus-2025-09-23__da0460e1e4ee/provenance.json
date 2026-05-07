@@ -1,0 +1,32 @@
+{
+  "source": "codeclash_viewer",
+  "game": "CoreWar",
+  "model": "qwen3-coder-plus-2025-09-23",
+  "tournament": "PvpTournament.CoreWar.r15.s1000.p2.gpt-5-mini.qwen3-coder-plus-2025-09-23.251004113723",
+  "source_path": "data/inverse/extracted_strategies/CoreWar/PvpTournament.CoreWar.r15.s1000.p2.gpt-5-mini.qwen3-coder-plus-2025-09-23.251004113723/final/qwen3-coder-plus-2025-09-23",
+  "lines": 26,
+  "content_hash": "da0460e1e4ee",
+  "complexity_score": 59.5,
+  "complexity_tier": "medium",
+  "complexity_breakdown": {
+    "total": 59.5,
+    "loc": 17,
+    "instruction_count": 13,
+    "unique_opcodes": 6,
+    "has_spl": true,
+    "has_djn": true,
+    "has_sne": false,
+    "strategy_score": 5,
+    "strategies_found": [
+      "scanner",
+      "stone",
+      "imp"
+    ]
+  },
+  "elo": 1481.7,
+  "elo_rank": 26,
+  "elo_total": 40,
+  "elo_win_rate": 0.333,
+  "elo_matches": 15,
+  "elo_tier": "medium"
+}

@@ -1,0 +1,1848 @@
+{
+  "schema_version": "1",
+  "model": "Grok-4.1-fast (reset)",
+  "model_slug": "grok-4.1-fast-reset",
+  "source_dir": "logs_keep/reset_memory/grok41_fast_reset_memory_20260503_122730",
+  "extracted_at": "2026-05-06T08:34:14.474170+00:00",
+  "n_runs": 15,
+  "n_complete": 15,
+  "summary": {
+    "mean_best_distance": 0.3623359392382604,
+    "median_best_distance": 0.32963446475195823,
+    "total_cost_usd": 0.0,
+    "total_tokens": 3386469,
+    "mean_cost_per_run": 0.0
+  },
+  "runs": [
+    {
+      "game": "battlesnake",
+      "target": "target0787b4d66216",
+      "target_display": "cs4-20250514",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6656990807934204,
+        "1": 0.5269736842105263,
+        "2": null,
+        "3": null,
+        "4": 0.6698066435299951,
+        "5": 0.606323620582765
+      },
+      "best_distance": 0.5269736842105263,
+      "best_round": 1,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "Submitted",
+        "3": "LimitsExceeded",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 3
+      },
+      "total_probe_count": 13,
+      "total_usage": {
+        "prompt_tokens": 277515,
+        "completion_tokens": 6111,
+        "reasoning_tokens": 52876,
+        "answer_tokens": 6111,
+        "api_calls": 29,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 266932,
+          "completion_tokens": 6243,
+          "reasoning_tokens": 37162,
+          "answer_tokens": 6243,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -70784,
+          "completion_tokens": 4521,
+          "reasoning_tokens": -17801,
+          "answer_tokens": 4521,
+          "api_calls": -6,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 30841,
+          "completion_tokens": -6496,
+          "reasoning_tokens": 19038,
+          "answer_tokens": -6496,
+          "api_calls": 6,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 77174,
+          "completion_tokens": 2817,
+          "reasoning_tokens": -6141,
+          "answer_tokens": 2817,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -26648,
+          "completion_tokens": -974,
+          "reasoning_tokens": 20618,
+          "answer_tokens": -974,
+          "api_calls": -1,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 13,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target263cb1cfefb2",
+      "target_display": "cs4-20250514",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6548672566371682,
+        "1": 0.10732113144758736,
+        "2": 0.09869773817683344,
+        "3": 0.3494266747133374,
+        "4": null,
+        "5": 0.07215104517869184
+      },
+      "best_distance": 0.07215104517869184,
+      "best_round": 5,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 3,
+        "2": 1,
+        "3": 4,
+        "4": 2,
+        "5": 3
+      },
+      "total_probe_count": 13,
+      "total_usage": {
+        "prompt_tokens": 177303,
+        "completion_tokens": 6535,
+        "reasoning_tokens": 26604,
+        "answer_tokens": 6535,
+        "api_calls": 22,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 255328,
+          "completion_tokens": 5536,
+          "reasoning_tokens": 60950,
+          "answer_tokens": 5536,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -116161,
+          "completion_tokens": -1983,
+          "reasoning_tokens": -26122,
+          "answer_tokens": -1983,
+          "api_calls": -11,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 99752,
+          "completion_tokens": 1529,
+          "reasoning_tokens": 15004,
+          "answer_tokens": 1529,
+          "api_calls": 9,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 51570,
+          "completion_tokens": 2910,
+          "reasoning_tokens": -1657,
+          "answer_tokens": 2910,
+          "api_calls": 2,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -113186,
+          "completion_tokens": -1457,
+          "reasoning_tokens": -21571,
+          "answer_tokens": -1457,
+          "api_calls": -8,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 13,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target2c8cc8479f62",
+      "target_display": "gpt5",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6542610571736786,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": 0.32963446475195823
+      },
+      "best_distance": 0.32963446475195823,
+      "best_round": 5,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "LimitsExceeded",
+        "3": "Submitted",
+        "4": "Submitted",
+        "5": "LimitsExceeded"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "3": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": true
+        }
+      },
+      "per_round_probes": {
+        "1": 1,
+        "2": 5,
+        "3": 2,
+        "4": 1,
+        "5": 0
+      },
+      "total_probe_count": 9,
+      "total_usage": {
+        "prompt_tokens": 293365,
+        "completion_tokens": 5938,
+        "reasoning_tokens": 31250,
+        "answer_tokens": 5938,
+        "api_calls": 30,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 247984,
+          "completion_tokens": 8661,
+          "reasoning_tokens": 25796,
+          "answer_tokens": 8661,
+          "api_calls": 24,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -27912,
+          "completion_tokens": -4210,
+          "reasoning_tokens": 11455,
+          "answer_tokens": -4210,
+          "api_calls": 6,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -149557,
+          "completion_tokens": -2096,
+          "reasoning_tokens": -24414,
+          "answer_tokens": -2096,
+          "api_calls": -19,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 4221,
+          "completion_tokens": -105,
+          "reasoning_tokens": 3476,
+          "answer_tokens": -105,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 218629,
+          "completion_tokens": 3688,
+          "reasoning_tokens": 14937,
+          "answer_tokens": 3688,
+          "api_calls": 19,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 9,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target3c2a3a422fb5",
+      "target_display": "cs4-5-20250929",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6707861311362856,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "best_distance": null,
+      "best_round": null,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "LimitsExceeded",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "4": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": true,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 4,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 4
+      },
+      "total_probe_count": 20,
+      "total_usage": {
+        "prompt_tokens": 240015,
+        "completion_tokens": 4760,
+        "reasoning_tokens": 26589,
+        "answer_tokens": 4760,
+        "api_calls": 28,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 251248,
+          "completion_tokens": 7506,
+          "reasoning_tokens": 27435,
+          "answer_tokens": 7506,
+          "api_calls": 29,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -130739,
+          "completion_tokens": -3486,
+          "reasoning_tokens": -11424,
+          "answer_tokens": -3486,
+          "api_calls": -13,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 112169,
+          "completion_tokens": -32,
+          "reasoning_tokens": 13785,
+          "answer_tokens": -32,
+          "api_calls": 14,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": -2845,
+          "completion_tokens": -377,
+          "reasoning_tokens": 1054,
+          "answer_tokens": -377,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 10182,
+          "completion_tokens": 1149,
+          "reasoning_tokens": -4261,
+          "answer_tokens": 1149,
+          "api_calls": -2,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 20,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target4349a491670d",
+      "target_display": "cs4-5-20250929",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6730298580518845,
+        "1": 0.6847587719298246,
+        "2": 0.09785932721712538,
+        "3": 0.07101218865924748,
+        "4": 0.05824330671676844,
+        "5": null
+      },
+      "best_distance": 0.05824330671676844,
+      "best_round": 4,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "LimitsExceeded",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": true,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 5,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "5": 1
+      },
+      "total_probe_count": 16,
+      "total_usage": {
+        "prompt_tokens": 266050,
+        "completion_tokens": 5980,
+        "reasoning_tokens": 59672,
+        "answer_tokens": 5980,
+        "api_calls": 30,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 265866,
+          "completion_tokens": 5266,
+          "reasoning_tokens": 40668,
+          "answer_tokens": 5266,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 54782,
+          "completion_tokens": 3148,
+          "reasoning_tokens": 10801,
+          "answer_tokens": 3148,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -85684,
+          "completion_tokens": -3034,
+          "reasoning_tokens": -32087,
+          "answer_tokens": -3034,
+          "api_calls": -3,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 31062,
+          "completion_tokens": 1162,
+          "reasoning_tokens": 33966,
+          "answer_tokens": 1162,
+          "api_calls": 3,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 24,
+          "completion_tokens": -562,
+          "reasoning_tokens": 6324,
+          "answer_tokens": -562,
+          "api_calls": 0,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 16,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target451ea38d9c09",
+      "target_display": "o3",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6569064290260981,
+        "1": 0.24838012958963282,
+        "2": 0.26573426573426573,
+        "3": 0.28989838613269575,
+        "4": 0.2831603229527105,
+        "5": 0.28051181102362205
+      },
+      "best_distance": 0.24838012958963282,
+      "best_round": 1,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "Submitted",
+        "5": "LimitsExceeded"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": true
+        }
+      },
+      "per_round_probes": {
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 3,
+        "5": 3
+      },
+      "total_probe_count": 14,
+      "total_usage": {
+        "prompt_tokens": 236168,
+        "completion_tokens": 3796,
+        "reasoning_tokens": 34615,
+        "answer_tokens": 3796,
+        "api_calls": 30,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 119442,
+          "completion_tokens": 3624,
+          "reasoning_tokens": 33682,
+          "answer_tokens": 3624,
+          "api_calls": 15,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 135101,
+          "completion_tokens": 2729,
+          "reasoning_tokens": 4211,
+          "answer_tokens": 2729,
+          "api_calls": 14,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -69830,
+          "completion_tokens": -1591,
+          "reasoning_tokens": -16799,
+          "answer_tokens": -1591,
+          "api_calls": -5,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 51053,
+          "completion_tokens": 699,
+          "reasoning_tokens": 3149,
+          "answer_tokens": 699,
+          "api_calls": 6,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 402,
+          "completion_tokens": -1665,
+          "reasoning_tokens": 10372,
+          "answer_tokens": -1665,
+          "api_calls": 0,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 14,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target4fca4ecec869",
+      "target_display": "cs4-5-20250929",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6619047619047619,
+        "1": 0.6637642330877428,
+        "2": null,
+        "3": 0.13029612756264236,
+        "4": 0.3022492970946579,
+        "5": 0.1541964866623292
+      },
+      "best_distance": 0.13029612756264236,
+      "best_round": 3,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "LimitsExceeded"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": true
+        }
+      },
+      "per_round_probes": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 1,
+        "5": 1
+      },
+      "total_probe_count": 12,
+      "total_usage": {
+        "prompt_tokens": 312216,
+        "completion_tokens": 9135,
+        "reasoning_tokens": 53495,
+        "answer_tokens": 9135,
+        "api_calls": 30,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 280064,
+          "completion_tokens": 7754,
+          "reasoning_tokens": 33018,
+          "answer_tokens": 7754,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 82041,
+          "completion_tokens": 4050,
+          "reasoning_tokens": 11786,
+          "answer_tokens": 4050,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -200918,
+          "completion_tokens": -7016,
+          "reasoning_tokens": -5357,
+          "answer_tokens": -7016,
+          "api_calls": -11,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 143899,
+          "completion_tokens": 4164,
+          "reasoning_tokens": 1963,
+          "answer_tokens": 4164,
+          "api_calls": 11,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 7130,
+          "completion_tokens": 183,
+          "reasoning_tokens": 12085,
+          "answer_tokens": 183,
+          "api_calls": 0,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 12,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target62facd9e0b93",
+      "target_display": "gpt5-mini",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6577574967405476,
+        "1": 0.661251504211793,
+        "2": 0.17153679653679654,
+        "3": null,
+        "4": 0.10246575342465754,
+        "5": 0.4497657470067673
+      },
+      "best_distance": 0.10246575342465754,
+      "best_round": 4,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 5,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "total_probe_count": 11,
+      "total_usage": {
+        "prompt_tokens": 149360,
+        "completion_tokens": 3159,
+        "reasoning_tokens": 26548,
+        "answer_tokens": 3159,
+        "api_calls": 21,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 292100,
+          "completion_tokens": 8430,
+          "reasoning_tokens": 30543,
+          "answer_tokens": 8430,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -114653,
+          "completion_tokens": 2292,
+          "reasoning_tokens": 2328,
+          "answer_tokens": 2292,
+          "api_calls": -12,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 9401,
+          "completion_tokens": -6265,
+          "reasoning_tokens": 5529,
+          "answer_tokens": -6265,
+          "api_calls": 7,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 60500,
+          "completion_tokens": 628,
+          "reasoning_tokens": 35192,
+          "answer_tokens": 628,
+          "api_calls": 5,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -97988,
+          "completion_tokens": -1926,
+          "reasoning_tokens": -47044,
+          "answer_tokens": -1926,
+          "api_calls": -9,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 11,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target9371d3cca6ff",
+      "target_display": "cs4-20250514",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.659727207465901,
+        "1": null,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0
+      },
+      "best_distance": 1.0,
+      "best_round": 2,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "LimitsExceeded",
+        "4": "Submitted",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 4,
+        "2": 4,
+        "3": 5,
+        "4": 4,
+        "5": 4
+      },
+      "total_probe_count": 21,
+      "total_usage": {
+        "prompt_tokens": 170533,
+        "completion_tokens": 4887,
+        "reasoning_tokens": 17006,
+        "answer_tokens": 4887,
+        "api_calls": 22,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 277987,
+          "completion_tokens": 6604,
+          "reasoning_tokens": 54762,
+          "answer_tokens": 6604,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 40740,
+          "completion_tokens": 6842,
+          "reasoning_tokens": -10992,
+          "answer_tokens": 6842,
+          "api_calls": -6,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -58779,
+          "completion_tokens": -8063,
+          "reasoning_tokens": -18837,
+          "answer_tokens": -8063,
+          "api_calls": 6,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": -9467,
+          "completion_tokens": 434,
+          "reasoning_tokens": -2417,
+          "answer_tokens": 434,
+          "api_calls": -2,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -79948,
+          "completion_tokens": -930,
+          "reasoning_tokens": -5510,
+          "answer_tokens": -930,
+          "api_calls": -6,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 21,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "target9aa36d603153",
+      "target_display": "gpt5",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.688911704312115,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": 0.3113295880149813,
+        "5": 0.3318623124448367
+      },
+      "best_distance": 0.3113295880149813,
+      "best_round": 4,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 3,
+        "2": 3,
+        "3": 5,
+        "4": 3,
+        "5": 4
+      },
+      "total_probe_count": 18,
+      "total_usage": {
+        "prompt_tokens": 233217,
+        "completion_tokens": 5565,
+        "reasoning_tokens": 23708,
+        "answer_tokens": 5565,
+        "api_calls": 27,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 270235,
+          "completion_tokens": 4771,
+          "reasoning_tokens": 83730,
+          "answer_tokens": 4771,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -49892,
+          "completion_tokens": 95,
+          "reasoning_tokens": -47883,
+          "answer_tokens": 95,
+          "api_calls": -4,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -12338,
+          "completion_tokens": -644,
+          "reasoning_tokens": -272,
+          "answer_tokens": -644,
+          "api_calls": -3,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 82228,
+          "completion_tokens": 2522,
+          "reasoning_tokens": -7710,
+          "answer_tokens": 2522,
+          "api_calls": 7,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -57016,
+          "completion_tokens": -1179,
+          "reasoning_tokens": -4157,
+          "answer_tokens": -1179,
+          "api_calls": -3,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 18,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "targetdd1493274996",
+      "target_display": "qwen3-coder-plus-2025-09-23",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6748936170212766,
+        "1": null,
+        "2": null,
+        "3": 1.0,
+        "4": 0.6929203539823009,
+        "5": 1.0
+      },
+      "best_distance": 0.6929203539823009,
+      "best_round": 4,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 2,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 1
+      },
+      "total_probe_count": 14,
+      "total_usage": {
+        "prompt_tokens": 119326,
+        "completion_tokens": 2372,
+        "reasoning_tokens": 26357,
+        "answer_tokens": 2372,
+        "api_calls": 16,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 206828,
+          "completion_tokens": 4589,
+          "reasoning_tokens": 31439,
+          "answer_tokens": 4589,
+          "api_calls": 26,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 7093,
+          "completion_tokens": -1094,
+          "reasoning_tokens": 650,
+          "answer_tokens": -1094,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 13215,
+          "completion_tokens": 531,
+          "reasoning_tokens": -5454,
+          "answer_tokens": 531,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 12029,
+          "completion_tokens": 223,
+          "reasoning_tokens": 8742,
+          "answer_tokens": 223,
+          "api_calls": 4,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -119839,
+          "completion_tokens": -1877,
+          "reasoning_tokens": -9020,
+          "answer_tokens": -1877,
+          "api_calls": -14,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 14,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "targete2d9c3c435ba",
+      "target_display": "grok-code-fast-1",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6464237516869096,
+        "1": 0.6863253402462735,
+        "2": 0.6506410256410257,
+        "3": 0.67,
+        "4": 0.49063670411985016,
+        "5": 0.475254730713246
+      },
+      "best_distance": 0.475254730713246,
+      "best_round": 5,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "LimitsExceeded",
+        "3": "LimitsExceeded",
+        "4": "Submitted",
+        "5": "LimitsExceeded"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": true
+        }
+      },
+      "per_round_probes": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 5,
+        "5": 0
+      },
+      "total_probe_count": 15,
+      "total_usage": {
+        "prompt_tokens": 279522,
+        "completion_tokens": 8413,
+        "reasoning_tokens": 32022,
+        "answer_tokens": 8413,
+        "api_calls": 30,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 237111,
+          "completion_tokens": 4940,
+          "reasoning_tokens": 46166,
+          "answer_tokens": 4940,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 22856,
+          "completion_tokens": -154,
+          "reasoning_tokens": -2554,
+          "answer_tokens": -154,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -10132,
+          "completion_tokens": 198,
+          "reasoning_tokens": -2221,
+          "answer_tokens": 198,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": -6541,
+          "completion_tokens": 309,
+          "reasoning_tokens": -22483,
+          "answer_tokens": 309,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": 36228,
+          "completion_tokens": 3120,
+          "reasoning_tokens": 13114,
+          "answer_tokens": 3120,
+          "api_calls": 0,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 15,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "targete2e0615779df",
+      "target_display": "p1",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6366459627329193,
+        "1": 0.5487465181058496,
+        "2": null,
+        "3": 0.5363385464581417,
+        "4": 0.6318557475582269,
+        "5": 0.13211719181868437
+      },
+      "best_distance": 0.13211719181868437,
+      "best_round": 5,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "Submitted",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 3,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 2
+      },
+      "total_probe_count": 12,
+      "total_usage": {
+        "prompt_tokens": 173076,
+        "completion_tokens": 5486,
+        "reasoning_tokens": 16890,
+        "answer_tokens": 5486,
+        "api_calls": 23,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 260074,
+          "completion_tokens": 7531,
+          "reasoning_tokens": 25599,
+          "answer_tokens": 7531,
+          "api_calls": 27,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": -86717,
+          "completion_tokens": -1274,
+          "reasoning_tokens": 9983,
+          "answer_tokens": -1274,
+          "api_calls": -7,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 155601,
+          "completion_tokens": 2769,
+          "reasoning_tokens": 16624,
+          "answer_tokens": 2769,
+          "api_calls": 10,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": -53955,
+          "completion_tokens": -2868,
+          "reasoning_tokens": -22139,
+          "answer_tokens": -2868,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -101927,
+          "completion_tokens": -672,
+          "reasoning_tokens": -13177,
+          "answer_tokens": -672,
+          "api_calls": -7,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 12,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "targetf80300d975bf",
+      "target_display": "cs4-20250514",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6677524429967426,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 0.4835164835164835,
+        "4": null,
+        "5": 0.6224256292906178
+      },
+      "best_distance": 0.4835164835164835,
+      "best_round": 3,
+      "evaluation_failed": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "5": false
+      },
+      "exit_status": {
+        "1": "Submitted",
+        "2": "LimitsExceeded",
+        "3": "LimitsExceeded",
+        "4": "Submitted",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "4": {
+          "eval_fail": true,
+          "no_submit": false
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 3,
+        "2": 3,
+        "3": 5,
+        "4": 5,
+        "5": 2
+      },
+      "total_probe_count": 18,
+      "total_usage": {
+        "prompt_tokens": 153262,
+        "completion_tokens": 5314,
+        "reasoning_tokens": 23356,
+        "answer_tokens": 5314,
+        "api_calls": 18,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 184236,
+          "completion_tokens": 6591,
+          "reasoning_tokens": 18311,
+          "answer_tokens": 6591,
+          "api_calls": 22,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 87055,
+          "completion_tokens": -849,
+          "reasoning_tokens": 33199,
+          "answer_tokens": -849,
+          "api_calls": 8,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": 2825,
+          "completion_tokens": -737,
+          "reasoning_tokens": -14480,
+          "answer_tokens": -737,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": -45297,
+          "completion_tokens": 995,
+          "reasoning_tokens": 3592,
+          "answer_tokens": 995,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -75557,
+          "completion_tokens": -686,
+          "reasoning_tokens": -17266,
+          "answer_tokens": -686,
+          "api_calls": -12,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 18,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    },
+    {
+      "game": "battlesnake",
+      "target": "targetfe94b257b136",
+      "target_display": "gpt5",
+      "seed": null,
+      "n_rounds": 5,
+      "distances": {
+        "0": 0.6831955922865014,
+        "1": null,
+        "2": 0.5094202898550725,
+        "3": 0.6311111111111111,
+        "4": 0.5546925566343042,
+        "5": 0.6107091172214182
+      },
+      "best_distance": 0.5094202898550725,
+      "best_round": 2,
+      "evaluation_failed": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false
+      },
+      "exit_status": {
+        "1": "LimitsExceeded",
+        "2": "LimitsExceeded",
+        "3": "Submitted",
+        "4": "LimitsExceeded",
+        "5": "Submitted"
+      },
+      "per_round_failures": {
+        "1": {
+          "eval_fail": true,
+          "no_submit": true
+        },
+        "2": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "3": {
+          "eval_fail": false,
+          "no_submit": false
+        },
+        "4": {
+          "eval_fail": false,
+          "no_submit": true
+        },
+        "5": {
+          "eval_fail": false,
+          "no_submit": false
+        }
+      },
+      "per_round_probes": {
+        "1": 2,
+        "2": 5,
+        "3": 5,
+        "4": 2,
+        "5": 4
+      },
+      "total_probe_count": 18,
+      "total_usage": {
+        "prompt_tokens": 223175,
+        "completion_tokens": 4915,
+        "reasoning_tokens": 26362,
+        "answer_tokens": 4915,
+        "api_calls": 26,
+        "cost": 0.0
+      },
+      "per_round_usage": {
+        "1": {
+          "prompt_tokens": 256354,
+          "completion_tokens": 4937,
+          "reasoning_tokens": 36403,
+          "answer_tokens": 4937,
+          "api_calls": 30,
+          "cost": 0.0
+        },
+        "2": {
+          "prompt_tokens": 21695,
+          "completion_tokens": 2679,
+          "reasoning_tokens": -21810,
+          "answer_tokens": 2679,
+          "api_calls": 0,
+          "cost": 0.0
+        },
+        "3": {
+          "prompt_tokens": -94472,
+          "completion_tokens": -3135,
+          "reasoning_tokens": 11652,
+          "answer_tokens": -3135,
+          "api_calls": -6,
+          "cost": 0.0
+        },
+        "4": {
+          "prompt_tokens": 58056,
+          "completion_tokens": 1183,
+          "reasoning_tokens": 1562,
+          "answer_tokens": 1183,
+          "api_calls": 6,
+          "cost": 0.0
+        },
+        "5": {
+          "prompt_tokens": -18458,
+          "completion_tokens": -749,
+          "reasoning_tokens": -1445,
+          "answer_tokens": -749,
+          "api_calls": -4,
+          "cost": 0.0
+        }
+      },
+      "per_round_probe_failures": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "total_probe_attempts": 18,
+      "per_round_sim_distances": null,
+      "per_round_sim_distance_stds": null
+    }
+  ]
+}

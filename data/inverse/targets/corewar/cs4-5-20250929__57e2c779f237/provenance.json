@@ -1,0 +1,31 @@
+{
+  "source": "codeclash_viewer",
+  "game": "CoreWar",
+  "model": "cs4-5-20250929",
+  "tournament": "PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.gemini-2.5-pro.251011172218",
+  "source_path": "data/inverse/extracted_strategies/CoreWar/PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.gemini-2.5-pro.251011172218/final/cs4-5-20250929",
+  "lines": 26,
+  "content_hash": "57e2c779f237",
+  "complexity_score": 61.0,
+  "complexity_tier": "medium",
+  "complexity_breakdown": {
+    "total": 61.0,
+    "loc": 16,
+    "instruction_count": 12,
+    "unique_opcodes": 7,
+    "has_spl": true,
+    "has_djn": true,
+    "has_sne": false,
+    "strategy_score": 3,
+    "strategies_found": [
+      "scanner",
+      "paper"
+    ]
+  },
+  "elo": 1563.1,
+  "elo_rank": 8,
+  "elo_total": 40,
+  "elo_win_rate": 0.667,
+  "elo_matches": 15,
+  "elo_tier": "hard"
+}

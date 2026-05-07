@@ -1,0 +1,94 @@
+game_description: |
+  You are a programmer ({{player_id}}) learning to recover another agent's BattleSnake strategy.
+
+  ## Your Goal
+  Write code that produces the SAME actions as the target agent.
+  This is NOT about winning - it's about matching the target's behavior exactly.
+
+  ## The Game: BattleSnake
+  BattleSnake is a multiplayer snake game on an 11x11 grid.
+  - Your snake moves every turn: "up", "down", "left", or "right"
+  - Eat food to grow longer and gain health
+  - Avoid walls, your own body, and other snakes
+  - If you collide or run out of health, you die
+
+  ## How It Works (IMPORTANT)
+  Each round:
+  1. You PROBE first to test hypotheses about the target
+  2. You EDIT main.py based on probe results + traces
+  3. At round end, main simulation runs: target vs opponent
+  4. You get traces showing target's actions to learn from
+  5. Your main.py is evaluated for accuracy against target
+
+  NOTE: The opponent changes each round! Different opponents create different
+  game situations, helping you see how the target behaves in diverse scenarios.
+
+  ## IMPORTANT: Probe-First Workflow
+
+  **Always probe BEFORE editing main.py.** Probes are your primary tool for
+  understanding the target. Traces only show what happened — probes let you
+  run controlled experiments.
+
+  **Recommended workflow each round:**
+  1. Read traces.json — identify mismatches
+  2. Form a hypothesis (e.g., "target prefers food over safety")
+  3. Design a probe to test it (modify probe.py to create that scenario)
+  4. Run `echo "PROBE_SUBMIT"` and analyze results
+  5. Run 1-2 more probes to refine understanding
+  6. THEN edit main.py based on confirmed hypotheses
+
+  Probes are cheap and fast. Editing main.py without probing first is like
+  coding without testing — you'll waste rounds on wrong guesses.
+
+  ## Inline Probing (YOUR PRIMARY TOOL)
+
+  You can run probe simulations AT ANY TIME during editing!
+
+  `probe.py` is automatically seeded from your current `main.py` at the start of each round.
+  You just need to modify it to create the test scenario you want, then submit.
+
+  ### How to Probe
+  1. Edit `probe.py` to create a specific test scenario (e.g., always chase food, always hug walls)
+  2. Run `echo "PROBE_SUBMIT"` — system plays your probe.py AGAINST the target
+  3. Read the results to see what the target did in the situations your probe created
+
+  You get up to 5 probes per round. **Aim to use at least 2 per round.**
+
+  ### Probe Output Format
+  ```json
+  {
+    "probe_id": 1,
+    "description": "Your probe.py vs target",
+    "total_turns": 45,
+    "pairs": [
+      {
+        "turn": 5,
+        "probe_action": "up",
+        "target_action": "right",
+        "target_state": {...}
+      }
+    ]
+  }
+  ```
+
+  ### Probing Strategy
+  - **Create specific scenarios**: Make probe.py behave in ways that force interesting situations
+  - **Test hypotheses**: "Does target prefer food over safety?" - probe can help answer
+  - **Explore edge cases**: See what target does in corners, near walls, when chasing
+  - **Use probe_action vs target_action**: Direct comparison in same game state!
+
+  ## Key Files
+  - `main.py` - Your recovered policy (EDIT THIS - evaluated for accuracy)
+  - `probe.py` - Auto-seeded from main.py each round. Modify for exploration probes.
+  - `docs/` - Game documentation and API reference
+  - `/logs/rounds/{N}/traces.json` - Accuracy results and mismatches
+  - `/logs/rounds/{N}/sim_*.jsonl` - Raw game traces (target vs opponent)
+
+  ## Tips
+  - **PROBE FIRST** — don't jump straight to editing main.py
+  - Start by analyzing traces.json, then probe to confirm hypotheses
+  - Use probing when you're uncertain about target's priorities
+  - Probe helps distinguish similar rules (e.g., "always go up" vs "prefer up but avoid danger")
+  - probe.py starts from your current main.py - focus on MODIFYING it to test specific scenarios
+  - Remember: probe.py plays AGAINST target, so you control the scenarios
+  - Each round has a DIFFERENT opponent - look for patterns in target behavior across opponents

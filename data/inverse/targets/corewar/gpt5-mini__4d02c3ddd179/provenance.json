@@ -1,0 +1,31 @@
+{
+  "source": "codeclash_viewer",
+  "game": "CoreWar",
+  "model": "gpt5-mini",
+  "tournament": "PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.gpt-5-mini.251011204734",
+  "source_path": "data/inverse/extracted_strategies/CoreWar/PvpTournament.CoreWar.r15.s1000.p2.claude-sonnet-4-5-20250929.gpt-5-mini.251011204734/final/gpt5-mini",
+  "lines": 34,
+  "content_hash": "4d02c3ddd179",
+  "complexity_score": 58.0,
+  "complexity_tier": "medium",
+  "complexity_breakdown": {
+    "total": 58.0,
+    "loc": 21,
+    "instruction_count": 20,
+    "unique_opcodes": 6,
+    "has_spl": true,
+    "has_djn": false,
+    "has_sne": false,
+    "strategy_score": 4,
+    "strategies_found": [
+      "scanner",
+      "bomber"
+    ]
+  },
+  "elo": 1459.2,
+  "elo_rank": 35,
+  "elo_total": 40,
+  "elo_win_rate": 0.267,
+  "elo_matches": 15,
+  "elo_tier": "easy"
+}
